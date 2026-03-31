@@ -1,0 +1,239 @@
+body{
+    background-color: black;
+}
+.main{
+    width: 50%;
+    height: 600px;
+    background-color: white;
+    margin: auto;
+    border-radius: 50%;
+    position: relative;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.main .icons{
+    position: absolute;
+    width: 10%;
+    /* position: relative; */
+    height: 90px;
+    right:160px;
+    top:60px;
+    box-sizing: border-box;
+    /* border-radius: 50%; */
+  
+}
+.icons i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .icon1{
+    position: absolute;
+    width: 10%;
+    /* background-color: gray; */
+    height: 90px;
+    right:80px;
+    top:140px;
+    box-sizing: border-box;
+}
+.icon1 i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .icon2{
+    position: absolute;
+    width: 10%;
+    /* background-color: gray; */
+    height: 90px;
+    right:30px;
+    top:250px;
+    box-sizing: border-box;
+}
+.icon2 i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .icon3{
+    position: absolute;
+    width: 10%;
+    /* background-color: gray; */
+    height: 90px;
+  right:70px;
+    top:370px;
+    box-sizing: border-box;
+}
+.icon3 i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .icon4{
+    position: absolute;
+    width: 10%;
+    height: 90px;
+  right:150px;
+    top:470px;
+    box-sizing: border-box;
+}
+.icon4 i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .iconss{
+    position: absolute;
+    width: 10%;
+    height: 90px;
+  right:320px;
+    top:30px;
+    box-sizing: border-box;
+}
+.iconss i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .iconsss{
+    position: absolute;
+    width: 10%;
+    height: 90px;
+  right:275px;
+    top:30px;
+    box-sizing: border-box;
+}
+.iconsss i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .icon5{
+    position: absolute;
+    width: 10%;
+    height: 90px;
+  right:295px;
+    top:510px;
+    box-sizing: border-box;
+}
+.icon5 i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .icon6{
+    position: absolute;
+    width: 10%;
+    height: 90px;
+ right:453px;
+    top:470px;
+    box-sizing: border-box;
+}
+.icon6 i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .icon8{
+    position: absolute;
+    width: 10%;
+    /* background-color: gray; */
+    height: 90px;
+  right:565px;
+    top:370px;
+    box-sizing: border-box;
+}
+.icon8 i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .icon9{
+    position: absolute;
+    width: 10%;
+    /* background-color: gray; */
+    height: 90px;
+    right:585px;
+    top:250px;
+    box-sizing: border-box;
+}
+.icon9 i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .icon10{
+    position: absolute;
+    width: 10%;
+    /* background-color: gray; */
+    height: 90px;
+    right:550px;
+    top:140px;
+    box-sizing: border-box;
+}
+.icon10 i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .icon101{
+    position: absolute;
+    width: 10%;
+    /* background-color: gray; */
+    height: 90px;
+    right:510px;
+    top:140px;
+    box-sizing: border-box;
+}
+.icon101 i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .icon1ele{
+    position: absolute;
+    width: 10%;
+    /* position: relative; */
+    height: 90px;
+    right:460px;
+    top:60px;
+    box-sizing: border-box;
+    /* border-radius: 50%; */
+  
+}
+.icon1ele i{
+    position: absolute;
+    font-size: 70px;
+}
+.main .iconelev{
+    position: absolute;
+    width: 10%;
+    /* position: relative; */
+    height: 90px;
+    right:420px;
+    top:60px;
+    box-sizing: border-box;
+    /* border-radius: 50%; */
+  
+}
+.iconelev i{
+    position: absolute;
+    font-size: 70px;
+}
+.lines{
+    background-color: black;
+    width: 35%;
+    height: 10px;
+    border-radius: 20px;
+    position: absolute;
+    top: 284px;
+    right: 90px;
+}
+.line1{
+      background-color: black;
+    width: 20%;
+    height: 10px;
+    border-radius: 20px;
+    position: absolute;
+    top: 252px;
+    right: 310px;
+    transform: rotate(30deg);
+}
+.line2{
+      background-color: red;
+    width: 19%;
+    height: 5px;
+    border-radius: 20px;
+    position: absolute;
+    top: 282px;
+    right: 318px;
+    transform: rotate(-35deg);
+    transform-origin: right;
+}
